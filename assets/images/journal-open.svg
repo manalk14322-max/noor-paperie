@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fffaf8"/>
+      <stop offset="100%" stop-color="#f5effc"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#b395a3" flood-opacity=".2"/>
+    </filter>
+  </defs>
+  <rect width="800" height="900" rx="44" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <path d="M134 222c0-30 24-54 54-54h166c80 0 144 64 144 144v372H252c-66 0-118-52-118-118V222Z" fill="#fff"/>
+    <path d="M666 222c0-30-24-54-54-54H446c-80 0-144 64-144 144v372h246c66 0 118-52 118-118V222Z" fill="#fff"/>
+    <path d="M166 224h156c64 0 116 52 116 116v286H236c-38 0-70-32-70-70V224Z" fill="#f8e7eb"/>
+    <path d="M634 224H478c-64 0-116 52-116 116v286h202c38 0 70-32 70-70V224Z" fill="#efe5fa"/>
+    <path d="M222 308h146M222 364h126M222 420h138M222 476h122" stroke="#d6bac4" stroke-width="10" stroke-linecap="round"/>
+    <path d="M474 308h140M474 364h120M474 420h134M474 476h118" stroke="#cab8dc" stroke-width="10" stroke-linecap="round"/>
+    <rect x="388" y="220" width="24" height="420" rx="12" fill="#ddd0d8"/>
+  </g>
+</svg>

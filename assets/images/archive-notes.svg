@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fffaf8"/>
+      <stop offset="100%" stop-color="#f5effc"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#a88e99" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="900" rx="44" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <rect x="166" y="214" width="420" height="120" rx="28" fill="#ffffff"/>
+    <rect x="188" y="232" width="378" height="84" rx="22" fill="#f6d7df"/>
+    <rect x="208" y="378" width="420" height="120" rx="28" fill="#ffffff"/>
+    <rect x="230" y="396" width="378" height="84" rx="22" fill="#ede2f8"/>
+    <rect x="146" y="542" width="420" height="120" rx="28" fill="#ffffff"/>
+    <rect x="168" y="560" width="378" height="84" rx="22" fill="#f2e1d0"/>
+    <rect x="568" y="242" width="18" height="64" rx="9" fill="#e8b6c6"/>
+    <rect x="610" y="406" width="18" height="64" rx="9" fill="#ccb8df"/>
+    <rect x="548" y="570" width="18" height="64" rx="9" fill="#d8bea4"/>
+  </g>
+</svg>

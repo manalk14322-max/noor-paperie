@@ -1,0 +1,276 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noor Paperie | Checkout</title>
+  <meta name="description" content="Secure Noor Paperie checkout with polished form layout, order summary, and premium stationery storefront styling.">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/store-refresh.css">
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body class="storefront-page">
+  <div class="utility-bar">
+    <div class="container utility-bar__inner">
+      <div>Secure checkout | Pakistan | PKR Rs.</div>
+      <div>
+        <a href="index.html">Home</a> |
+        <a href="collection.html">Collection</a> |
+        <a href="product.html">Product</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="announcement-bar announcement-bar--store">
+    <div class="container announcement-bar__inner">
+      <span class="announcement-bar__pill">Checkout</span>
+      <span>Free shipping unlocked on this order | Secure premium checkout</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="brand-header">
+        <a class="logo" href="index.html" aria-label="Noor Paperie home">
+          <span class="logo__mark"><span class="logo__monogram">NP</span></span>
+          <span class="logo__text">
+            <span class="logo__name">Noor Paperie</span>
+            <span class="logo__tag">Secure checkout</span>
+          </span>
+        </a>
+        <div class="header-search search-shell">
+          <label class="search-bar" aria-label="Search products">
+            <svg class="icon" aria-hidden="true"><use href="assets/images/icons.svg#icon-search"></use></svg>
+            <input type="search" placeholder="Search products before checkout..." data-search-input>
+          </label>
+          <div class="search-dropdown" data-search-results></div>
+        </div>
+        <div class="brand-actions">
+          <a class="header-text-link" href="collection.html">Continue shopping</a>
+          <a class="icon-button cart-link" href="checkout.html" aria-label="Cart">
+            <svg class="icon" aria-hidden="true"><use href="assets/images/icons.svg#icon-cart"></use></svg>
+            <span class="cart-badge" data-cart-count hidden>0</span>
+          </a>
+          <button class="icon-button menu-toggle" type="button" data-mobile-toggle aria-label="Open menu">
+            <svg class="icon" aria-hidden="true"><use href="assets/images/icons.svg#icon-menu"></use></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="mobile-panel" data-mobile-panel>
+      <button class="mobile-panel__backdrop" type="button" data-mobile-close aria-label="Close menu"></button>
+      <div class="mobile-panel__sheet">
+        <div class="mobile-panel__header">
+          <strong>Noor Paperie</strong>
+          <button class="icon-button" type="button" data-mobile-close aria-label="Close menu">
+            <svg class="icon" aria-hidden="true"><use href="assets/images/icons.svg#icon-arrow"></use></svg>
+          </button>
+        </div>
+        <div class="mobile-panel__nav">
+          <a class="mobile-panel__link" href="index.html">Home</a>
+          <a class="mobile-panel__link" href="collection.html">Collection</a>
+          <a class="mobile-panel__link" href="product.html">Product</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="checkout-steps" aria-label="Checkout steps">
+        <span class="checkout-step">1. Bag</span>
+        <span class="checkout-step is-active">2. Information</span>
+        <span class="checkout-step">3. Payment</span>
+      </div>
+
+      <div class="checkout-grid">
+        <form class="checkout-form">
+          <div class="form-section">
+            <span class="eyebrow">Checkout</span>
+            <h1>Complete your order</h1>
+            <p class="muted">A clean, trustworthy checkout designed to keep the final step simple, premium, and easy to complete on both desktop and mobile.</p>
+          </div>
+
+          <div class="form-section">
+            <h2>Contact information</h2>
+            <div class="form-grid">
+              <label class="field field--full">
+                <span>Email</span>
+                <input type="email" placeholder="you@example.com">
+              </label>
+              <label class="field">
+                <span>First name</span>
+                <input type="text" placeholder="Areeba">
+              </label>
+              <label class="field">
+                <span>Last name</span>
+                <input type="text" placeholder="Khan">
+              </label>
+              <label class="field field--full">
+                <span>Phone number</span>
+                <input type="tel" placeholder="+92 300 1234567">
+              </label>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h2>Delivery address</h2>
+            <div class="form-grid">
+              <label class="field field--full">
+                <span>Street address</span>
+                <input type="text" placeholder="House, street, area">
+              </label>
+              <label class="field">
+                <span>City</span>
+                <select>
+                  <option>Lahore</option>
+                  <option>Karachi</option>
+                  <option>Islamabad</option>
+                  <option>Rawalpindi</option>
+                  <option>Faisalabad</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>Postal code</span>
+                <input type="text" placeholder="54000">
+              </label>
+              <label class="field field--full">
+                <span>Order note</span>
+                <textarea placeholder="Add any gift note or delivery instruction."></textarea>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h2>Payment method</h2>
+            <div class="payment-options">
+              <label class="payment-card">
+                <input type="radio" name="payment" checked>
+                <div>
+                  <strong>Debit / credit card</strong>
+                  <div class="muted">Fastest option for a smoother premium checkout experience</div>
+                </div>
+              </label>
+              <label class="payment-card">
+                <input type="radio" name="payment">
+                <div>
+                  <strong>Cash on delivery</strong>
+                  <div class="muted">A familiar payment option for local e-commerce customers</div>
+                </div>
+              </label>
+              <label class="payment-card">
+                <input type="radio" name="payment">
+                <div>
+                  <strong>Bank transfer</strong>
+                  <div class="muted">Useful for gifting requests, custom sets, or bulk orders</div>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <div class="cart-note">
+            Your order details, delivery information, and payment method are presented in a clear flow designed to feel calm and trustworthy.
+          </div>
+
+          <button class="button button--full" type="button">Place order</button>
+        </form>
+
+        <aside class="order-summary">
+          <div>
+            <span class="eyebrow">Order Summary</span>
+            <h2>Your basket</h2>
+          </div>
+
+          <div class="summary-items">
+            <div class="summary-item">
+              <img src="https://images.unsplash.com/photo-1764818958908-d5efcec563d1?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=1200" alt="Bloom Cover Journal">
+              <div>
+                <strong>Bloom Cover Journal</strong>
+                <div class="muted">Qty 1</div>
+              </div>
+              <strong>PKR 2,790</strong>
+            </div>
+            <div class="summary-item">
+              <img src="https://images.unsplash.com/photo-1764818958942-f104ba6f8358?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=1200" alt="Soft Mint Pen Set">
+              <div>
+                <strong>Soft Mint Pen Set</strong>
+                <div class="muted">Qty 1</div>
+              </div>
+              <strong>PKR 980</strong>
+            </div>
+          </div>
+
+          <div class="summary-divider"></div>
+          <div class="summary-line"><span>Subtotal</span><strong>PKR 3,770</strong></div>
+          <div class="summary-line"><span>Shipping</span><strong>Free</strong></div>
+          <div class="summary-line"><span>Gift packaging</span><strong>PKR 0</strong></div>
+          <div class="summary-divider"></div>
+          <div class="summary-line"><span>Total</span><strong>PKR 3,770</strong></div>
+
+          <div class="cart-note">
+            Free shipping has already been unlocked on this basket. Add gift notes or delivery instructions before placing the order.
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer footer-store footer-store--pastel">
+    <div class="container">
+      <div class="footer-surface">
+        <div class="footer-brand-panel">
+          <a class="logo" href="index.html">
+            <span class="logo__mark"><span class="logo__monogram">NP</span></span>
+            <span class="logo__text">
+              <span class="logo__name">Noor Paperie</span>
+              <span class="logo__tag">Paper goods studio</span>
+            </span>
+          </a>
+          <p>Pretty paper goods for students, gifting, and calm desk rituals with a softer premium storefront feel.</p>
+          <a class="button button--soft footer-cta" href="collection.html">Shop the collection</a>
+        </div>
+
+        <div class="footer-columns">
+          <div class="footer-column">
+            <h3>Quick links</h3>
+            <a href="collection.html">Shop notebooks</a>
+            <a href="product.html">Featured product</a>
+            <a href="checkout.html">Checkout</a>
+            <a href="filters.html">Filters page</a>
+          </div>
+
+          <div class="footer-column">
+            <h3>Customer care</h3>
+            <a href="checkout.html">Shipping details</a>
+            <a href="checkout.html">Exchange policy</a>
+            <a href="checkout.html">Payment methods</a>
+            <a href="checkout.html">Order support</a>
+          </div>
+
+          <div class="footer-column">
+            <h3>Contact studio</h3>
+            <p>Gulberg, Lahore, Pakistan</p>
+            <a href="mailto:hello@noorpaperie.pk">hello@noorpaperie.pk</a>
+            <a href="tel:+923001112233">+92 300 1112233</a>
+            <p>Mon - Sat, 11am to 7pm</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-social-row" aria-label="Brand channels">
+        <span class="footer-social">IG</span>
+        <span class="footer-social">TT</span>
+        <span class="footer-social">PIN</span>
+        <span class="footer-social">WA</span>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Copyright 2026 Noor Paperie.</span>
+        <span>Pastel paper goods for study, gifting, and journaling.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
+

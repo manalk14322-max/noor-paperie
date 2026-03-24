@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 760">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff8f7"/>
+      <stop offset="55%" stop-color="#fbf7ff"/>
+      <stop offset="100%" stop-color="#f4ecdf"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#b894a3" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <rect width="900" height="760" rx="52" fill="url(#bg)"/>
+  <circle cx="156" cy="118" r="68" fill="#f8dce4"/>
+  <circle cx="742" cy="104" r="86" fill="#ebe0f8"/>
+  <circle cx="790" cy="644" r="92" fill="#f2e5d3"/>
+  <g filter="url(#shadow)">
+    <rect x="130" y="126" width="336" height="474" rx="36" fill="#fffdfc" transform="rotate(-7 130 126)"/>
+    <rect x="146" y="148" width="304" height="438" rx="28" fill="#f4d7e1" transform="rotate(-7 146 148)"/>
+    <rect x="178" y="202" width="238" height="300" rx="18" fill="#fffefc" transform="rotate(-7 178 202)"/>
+    <path d="M205 238h150M195 280h176M185 322h164M176 364h172M168 406h156" stroke="#d7bac4" stroke-width="10" stroke-linecap="round" transform="rotate(-7 176 364)"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="468" y="118" width="248" height="360" rx="34" fill="#ffffff" transform="rotate(8 468 118)"/>
+    <rect x="486" y="136" width="212" height="324" rx="26" fill="#e9def7" transform="rotate(8 486 136)"/>
+    <rect x="520" y="196" width="144" height="210" rx="14" fill="#fffefc" transform="rotate(8 520 196)"/>
+    <path d="M534 224h104M542 264h96M548 304h110M556 344h88" stroke="#c7b3dd" stroke-width="9" stroke-linecap="round" transform="rotate(8 556 344)"/>
+    <rect x="652" y="190" width="16" height="214" rx="8" fill="#c8b3dc" transform="rotate(8 652 190)"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="556" y="508" width="170" height="62" rx="31" fill="#fff"/>
+    <rect x="576" y="526" width="116" height="18" rx="9" fill="#f5d7e0"/>
+    <circle cx="614" cy="652" r="44" fill="#fff"/>
+    <circle cx="614" cy="652" r="20" fill="#f0dfcb"/>
+    <circle cx="734" cy="540" r="46" fill="#fff"/>
+    <circle cx="734" cy="540" r="20" fill="#eadff7"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="262" y="574" width="290" height="76" rx="28" fill="#ffffff"/>
+    <rect x="292" y="584" width="28" height="58" rx="14" fill="#f3d8b7"/>
+    <rect x="332" y="584" width="28" height="58" rx="14" fill="#e8dff8"/>
+    <rect x="372" y="584" width="28" height="58" rx="14" fill="#f6d6df"/>
+    <rect x="412" y="584" width="28" height="58" rx="14" fill="#dfeadd"/>
+    <rect x="452" y="584" width="28" height="58" rx="14" fill="#f0ddcd"/>
+    <rect x="492" y="584" width="28" height="58" rx="14" fill="#e6d4ef"/>
+  </g>
+</svg>

@@ -1,0 +1,665 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noor Paperie | Cute Stationery Online in Pakistan</title>
+  <meta name="description" content="Noor Paperie is a premium stationery brand concept for Pakistan with notebooks, journals, pens, journaling supplies, desk accessories, and a polished modern storefront.">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/store-refresh.css">
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body class="storefront-page">
+  <div class="utility-bar">
+    <div class="container utility-bar__inner">
+      <div>Pakistan | PKR Rs. | Premium stationery for study desks, gifting, and journaling</div>
+      <div>
+        <a href="collection.html">New arrivals</a> |
+        <a href="checkout.html">Track order</a> |
+        <a href="product.html">Gift wrap</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="announcement-bar announcement-bar--store">
+    <div class="container announcement-bar__inner">
+      <span class="announcement-bar__pill">Free Shipping</span>
+      <span>Free shipping across Pakistan on orders above Rs. 3,000</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="brand-header">
+        <a class="logo" href="index.html" aria-label="Noor Paperie home">
+          <span class="logo__mark"><span class="logo__monogram">NP</span></span>
+          <span class="logo__text">
+            <span class="logo__name">Noor Paperie</span>
+            <span class="logo__tag">Premium paper goods</span>
+          </span>
+        </a>
+
+        <div class="header-search search-shell">
+          <label class="search-bar" aria-label="Search products">
+            <svg class="icon" aria-hidden="true"><use href="assets/images/icons.svg#icon-search"></use></svg>
+            <input type="search" placeholder="Search journals, pens, planners, stickers..." data-search-input>
+          </label>
+          <div class="search-dropdown" data-search-results></div>
+        </div>
+
+        <div class="brand-actions">
+          <a class="header-text-link" href="product.html">Wishlist</a>
+          <a class="header-text-link" href="checkout.html">Account</a>
+          <a class="icon-button cart-link" href="checkout.html" aria-label="Cart">
+            <svg class="icon" aria-hidden="true"><use href="assets/images/icons.svg#icon-cart"></use></svg>
+            <span class="cart-badge" data-cart-count hidden>0</span>
+          </a>
+          <button class="icon-button menu-toggle" type="button" data-mobile-toggle aria-label="Open menu">
+            <svg class="icon" aria-hidden="true"><use href="assets/images/icons.svg#icon-menu"></use></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="header-nav">
+        <div class="header-links">
+          <div class="mega-menu-wrap">
+            <button class="nav-link nav-link--button is-active" type="button" data-menu-toggle aria-expanded="false">
+              Shop categories
+              <svg class="icon" aria-hidden="true"><use href="assets/images/icons.svg#icon-arrow"></use></svg>
+            </button>
+            <div class="mega-menu" data-mega-menu>
+              <div class="mega-menu__column">
+                <h3>Everyday Stationery</h3>
+                <div class="mega-menu__list">
+                  <a href="collection.html">Notebooks / journals</a>
+                  <a href="collection.html">Lined pages</a>
+                  <a href="collection.html">Grid pages</a>
+                  <a href="collection.html">Planners</a>
+                  <a href="collection.html">Pocket notepads</a>
+                </div>
+              </div>
+              <div class="mega-menu__column">
+                <h3>Journaling Supplies</h3>
+                <div class="mega-menu__list">
+                  <a href="index.html#featured-supplies">Stickers</a>
+                  <a href="index.html#featured-supplies">Washi tapes</a>
+                  <a href="index.html#featured-supplies">Tabs and sticky notes</a>
+                  <a href="index.html#featured-supplies">Pen sets</a>
+                  <a href="product.html">Gift-ready bundles</a>
+                </div>
+              </div>
+              <div class="mega-menu__column">
+                <h3>Desk and Lifestyle</h3>
+                <div class="mega-menu__list">
+                  <a href="index.html#shop-collections">Pouches</a>
+                  <a href="index.html#shop-collections">Desk accessories</a>
+                  <a href="index.html#shop-collections">Reading stands</a>
+                  <a href="checkout.html">Corporate gifting</a>
+                  <a href="checkout.html">Checkout</a>
+                </div>
+              </div>
+              <div class="mega-menu__feature">
+                <img src="https://images.unsplash.com/photo-1764818958942-f104ba6f8358?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=1400" alt="Pastel stationery edit">
+                <div>
+                  <strong>Signature desk edit</strong>
+                  <p class="muted">Pens, journals, planners, and paper tools arranged in a cleaner premium storefront system.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <a class="nav-link" href="collection.html">Notebooks</a>
+          <a class="nav-link" href="collection.html">Journals</a>
+          <a class="nav-link" href="#featured-supplies">Journaling supplies</a>
+          <a class="nav-link" href="#shop-collections">Desk accessories</a>
+          <a class="nav-link" href="product.html">Gift sets</a>
+        </div>
+        <a class="button button--soft" href="collection.html">Shop all</a>
+      </div>
+    </div>
+
+    <div class="category-bar">
+      <div class="container category-bar__inner">
+        <a class="category-pill is-current" href="collection.html">Notebooks / Journals</a>
+        <a class="category-pill" href="#featured-supplies">Pens / Pencils</a>
+        <a class="category-pill" href="#featured-supplies">Highlighters</a>
+        <a class="category-pill" href="#featured-supplies">Stickers</a>
+        <a class="category-pill" href="#featured-supplies">Washi Tapes</a>
+        <a class="category-pill" href="#shop-collections">Pouches</a>
+        <a class="category-pill" href="#shop-collections">Desk Organizers</a>
+        <a class="category-pill" href="product.html">Bundle Deals</a>
+      </div>
+    </div>
+
+    <div class="mobile-panel" data-mobile-panel>
+      <button class="mobile-panel__backdrop" type="button" data-mobile-close aria-label="Close menu"></button>
+      <div class="mobile-panel__sheet">
+        <div class="mobile-panel__header">
+          <strong>Noor Paperie</strong>
+          <button class="icon-button" type="button" data-mobile-close aria-label="Close menu">
+            <svg class="icon" aria-hidden="true"><use href="assets/images/icons.svg#icon-arrow"></use></svg>
+          </button>
+        </div>
+        <div class="mobile-panel__nav">
+          <a class="mobile-panel__link" href="index.html">Home</a>
+          <a class="mobile-panel__link" href="collection.html">Notebooks / journals</a>
+          <a class="mobile-panel__link" href="#featured-supplies">Journaling supplies</a>
+          <a class="mobile-panel__link" href="product.html">Gift sets</a>
+          <a class="mobile-panel__link" href="checkout.html">Checkout</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section section--tight">
+      <div class="container">
+        <div class="hero-store">
+          <div class="hero-store__copy">
+            <span class="eyebrow">Noor Paperie Edit</span>
+            <h1>Beautiful stationery for softer desks and sharper routines.</h1>
+            <p>Curated notebooks, journals, desk accessories, and giftable details designed to feel premium, feminine, and polished for students across Pakistan.</p>
+            <div class="hero-actions">
+              <a class="button" href="collection.html">Shop notebooks</a>
+              <a class="button button--secondary" href="#featured-products">See best sellers</a>
+            </div>
+            <div class="inline-stats">
+              <span>Premium paper goods</span>
+              <span>Gift-ready presentation</span>
+              <span>Fast local delivery</span>
+            </div>
+          </div>
+
+          <div class="hero-store__visual">
+            <div class="photo-panel">
+              <img src="https://images.unsplash.com/photo-1764818958942-f104ba6f8358?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=1600" alt="Premium stationery flat lay">
+              <div class="photo-panel__badge">
+                <strong>Spring desk edit</strong>
+                <span>Pastel writing tools, giftable journals, and pretty study accents</span>
+              </div>
+            </div>
+            <div class="promo-stack">
+              <a class="promo-card" href="collection.html">
+                <img src="https://images.unsplash.com/photo-1743385779312-73ea241025d8?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=900" alt="Notebook collection">
+                <strong>Notebook atelier</strong>
+                <p>Structured pages and polished covers for campus, journaling, and gifting.</p>
+              </a>
+              <a class="promo-card" href="product.html#related">
+                <img src="https://images.unsplash.com/photo-1706249433832-9705756d9916?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=900" alt="Cute premium drinkware">
+                <strong>Desk extras</strong>
+                <p>Cute accessories that make the stationery basket feel fuller and more premium.</p>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="new-arrivals-shell">
+          <div class="new-arrivals-head">
+            <span class="new-arrivals-kicker">Fresh Drop</span>
+            <h1 class="new-arrivals-title">New Arrivals</h1>
+            <p class="new-arrivals-subcopy">Discover the latest notebooks, journals, desk accessories, and soft stationery details curated for calm study spaces and gift-worthy everyday routines.</p>
+          </div>
+
+          <div class="arrivals-grid">
+            <article class="arrival-card">
+              <a class="arrival-card__media" href="product.html"><img src="https://images.unsplash.com/photo-1743385779312-73ea241025d8?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=1200" alt="Soft Bloom Notebook"></a>
+              <div class="arrival-card__body">
+                <span class="arrival-card__meta">Notebook</span>
+                <a class="arrival-card__title" href="product.html">Soft Bloom Notebook</a>
+                <div class="arrival-card__price">Rs.1,850.00 PKR</div>
+              </div>
+            </article>
+
+            <article class="arrival-card">
+              <a class="arrival-card__media" href="product.html"><img src="https://images.unsplash.com/photo-1764818958908-d5efcec563d1?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=1200" alt="Bloom Cover Journal"></a>
+              <div class="arrival-card__body">
+                <span class="arrival-card__meta">Journal</span>
+                <a class="arrival-card__title" href="product.html">Bloom Cover Journal</a>
+                <div class="arrival-card__price">Rs.2,790.00 PKR</div>
+              </div>
+            </article>
+
+            <article class="arrival-card">
+              <a class="arrival-card__media" href="product.html#related"><img src="https://images.unsplash.com/photo-1764818958942-f104ba6f8358?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=1200" alt="Mint Study Pen Set"></a>
+              <div class="arrival-card__body">
+                <span class="arrival-card__meta">Pens</span>
+                <a class="arrival-card__title" href="product.html#related">Mint Study Pen Set</a>
+                <div class="arrival-card__price">Rs.980.00 PKR</div>
+              </div>
+            </article>
+
+            <article class="arrival-card">
+              <a class="arrival-card__media" href="collection.html"><img src="https://images.unsplash.com/photo-1767216516661-deb40df6f489?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=1200" alt="Semester Reset Planner"></a>
+              <div class="arrival-card__body">
+                <span class="arrival-card__meta">Planner</span>
+                <a class="arrival-card__title" href="collection.html">Semester Reset Planner</a>
+                <div class="arrival-card__price">Rs.3,290.00 PKR</div>
+              </div>
+            </article>
+
+            <article class="arrival-card">
+              <a class="arrival-card__media" href="product.html#related"><img src="https://images.unsplash.com/photo-1765917921201-579794d9a55e?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=1200" alt="Cloud Study Highlighters"></a>
+              <div class="arrival-card__body">
+                <span class="arrival-card__meta">Highlighters</span>
+                <a class="arrival-card__title" href="product.html#related">Cloud Study Highlighters</a>
+                <div class="arrival-card__price">Rs.1,290.00 PKR</div>
+              </div>
+            </article>
+
+            <article class="arrival-card">
+              <a class="arrival-card__media" href="product.html#related"><img src="https://images.unsplash.com/photo-1764818958908-d5efcec563d1?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=1200" alt="Pastel Washi Tape Set"></a>
+              <div class="arrival-card__body">
+                <span class="arrival-card__meta">Washi Tape</span>
+                <a class="arrival-card__title" href="product.html#related">Pastel Washi Tape Set</a>
+                <div class="arrival-card__price">Rs.790.00 PKR</div>
+              </div>
+            </article>
+
+            <article class="arrival-card">
+              <a class="arrival-card__media" href="product.html"><img src="assets/images/notebook-oat.svg" alt="Quiet Reflection Notebook"></a>
+              <div class="arrival-card__body">
+                <span class="arrival-card__meta">Notebook</span>
+                <a class="arrival-card__title" href="product.html">Quiet Reflection Notebook</a>
+                <div class="arrival-card__price">Rs.2,090.00 PKR</div>
+              </div>
+            </article>
+
+            <article class="arrival-card">
+              <a class="arrival-card__media" href="product.html#related"><img src="assets/images/sticker-folio.svg" alt="Stationery Tape Bundle"></a>
+              <div class="arrival-card__body">
+                <span class="arrival-card__meta">Decor</span>
+                <a class="arrival-card__title" href="product.html#related">Stationery Tape Bundle</a>
+                <div class="arrival-card__price">Rs.1,450.00 PKR</div>
+              </div>
+            </article>
+
+            <article class="arrival-card">
+              <a class="arrival-card__media" href="product.html#related"><img src="assets/images/archive-notes.svg" alt="Pocket Memo Set"></a>
+              <div class="arrival-card__body">
+                <span class="arrival-card__meta">Memo Pads</span>
+                <a class="arrival-card__title" href="product.html#related">Pocket Memo Set</a>
+                <div class="arrival-card__price">Rs.1,150.00 PKR</div>
+              </div>
+            </article>
+
+            <article class="arrival-card">
+              <a class="arrival-card__media" href="product.html#related"><img src="assets/images/washi-ribbon.svg" alt="Creative Washi Roll Box"></a>
+              <div class="arrival-card__body">
+                <span class="arrival-card__meta">Washi Box</span>
+                <a class="arrival-card__title" href="product.html#related">Creative Washi Roll Box</a>
+                <div class="arrival-card__price">Rs.1,650.00 PKR</div>
+              </div>
+            </article>
+
+            <article class="arrival-card">
+              <a class="arrival-card__media" href="product.html#related"><img src="assets/images/study-pouch.svg" alt="Desk Carry Accessories"></a>
+              <div class="arrival-card__body">
+                <span class="arrival-card__meta">Accessories</span>
+                <a class="arrival-card__title" href="product.html#related">Desk Carry Accessories</a>
+                <div class="arrival-card__price">Rs.1,500.00 PKR</div>
+              </div>
+            </article>
+
+            <article class="arrival-card">
+              <a class="arrival-card__media" href="product.html#related"><img src="assets/images/planner-bundle.svg" alt="Multi Washi Organizer"></a>
+              <div class="arrival-card__body">
+                <span class="arrival-card__meta">Organizer</span>
+                <a class="arrival-card__title" href="product.html#related">Multi Washi Organizer</a>
+                <div class="arrival-card__price">Rs.2,250.00 PKR</div>
+              </div>
+            </article>
+          </div>
+
+          <div class="arrivals-actions">
+            <a class="button button--secondary" href="collection.html">View all</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="new-arrivals-shell new-arrivals-shell--secondary">
+          <div class="new-arrivals-head new-arrivals-head--compact">
+            <h2 class="new-arrivals-title">Coffee Cups</h2>
+          </div>
+
+          <div class="arrivals-grid">
+            <article class="arrival-card">
+              <a class="arrival-card__media" href="product.html#related"><img src="assets/images/cup-sakura.svg" alt="Sakura Double Layer Sip Cup"></a>
+              <div class="arrival-card__body">
+                <span class="arrival-card__meta">Drinkware</span>
+                <a class="arrival-card__title" href="product.html#related">Sakura Double Layer Sip Cup</a>
+                <div class="arrival-card__price">Rs.1,200.00 PKR</div>
+              </div>
+            </article>
+
+            <article class="arrival-card">
+              <a class="arrival-card__media" href="product.html#related"><img src="assets/images/cup-ribbon.svg" alt="Ribbon Daisy Printed Glass Cup"></a>
+              <div class="arrival-card__body">
+                <span class="arrival-card__meta">Glass Cup</span>
+                <a class="arrival-card__title" href="product.html#related">Ribbon Daisy Printed Glass Cup</a>
+                <div class="arrival-card__price">Rs.1,000.00 PKR</div>
+              </div>
+            </article>
+
+            <article class="arrival-card">
+              <a class="arrival-card__media" href="product.html#related"><img src="assets/images/cup-iced.svg" alt="Bamboo Lid Ribbon Iced Cup"></a>
+              <div class="arrival-card__body">
+                <span class="arrival-card__meta">Iced Cup</span>
+                <a class="arrival-card__title" href="product.html#related">Bamboo Lid Ribbon Iced Cup</a>
+                <div class="arrival-card__price">Rs.1,000.00 PKR</div>
+              </div>
+            </article>
+
+            <article class="arrival-card">
+              <a class="arrival-card__media" href="product.html#related"><img src="assets/images/cup-midnight.svg" alt="Midnight Steel Travel Cup"></a>
+              <div class="arrival-card__body">
+                <span class="arrival-card__meta">Travel Mug</span>
+                <a class="arrival-card__title" href="product.html#related">Midnight Steel Travel Cup</a>
+                <div class="arrival-card__price">Rs.2,000.00 PKR</div>
+              </div>
+            </article>
+
+            <article class="arrival-card">
+              <a class="arrival-card__media" href="product.html#related"><img src="assets/images/cup-golden.svg" alt="Golden Star Double Glass Cup Set"></a>
+              <div class="arrival-card__body">
+                <span class="arrival-card__meta">Cup Set</span>
+                <a class="arrival-card__title" href="product.html#related">Golden Star Double Glass Cup Set</a>
+                <div class="arrival-card__price">Rs.2,000.00 PKR</div>
+              </div>
+            </article>
+
+            <article class="arrival-card">
+              <a class="arrival-card__media" href="product.html#related"><img src="assets/images/cup-bow.svg" alt="Bow Glass Cup with Bamboo Lid"></a>
+              <div class="arrival-card__body">
+                <span class="arrival-card__meta">Cute Cup</span>
+                <a class="arrival-card__title" href="product.html#related">Bow Glass Cup with Bamboo Lid</a>
+                <div class="arrival-card__price">Rs.1,000.00 PKR</div>
+              </div>
+            </article>
+          </div>
+
+          <div class="arrivals-actions">
+            <a class="button button--secondary" href="product.html#related">View all</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="shop-collections">
+      <div class="container">
+        <div class="section-heading--store">
+          <div>
+            <span class="eyebrow">Shop Collections</span>
+            <h2 class="section-title">Browse by mood, function, and desk routine</h2>
+          </div>
+          <p>Explore the catalog the way customers actually shop: by notebooks, journaling supplies, desk organization, and gift-friendly stationery edits.</p>
+        </div>
+
+        <div class="collection-mosaic">
+          <a class="collection-tile" href="collection.html">
+            <img src="https://images.unsplash.com/photo-1743385779312-73ea241025d8?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=1200" alt="Open journal desk image">
+            <span class="collection-tile__content">
+              <strong>Notebooks / Journals</strong>
+              <span class="muted">Lined, grid, blank, dotted, and planner formats.</span>
+            </span>
+          </a>
+          <a class="collection-tile" href="#featured-supplies">
+            <img src="https://images.unsplash.com/photo-1764818958942-f104ba6f8358?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=1200" alt="Stacked stationery flat lay">
+            <span class="collection-tile__content">
+              <strong>Journaling Supplies</strong>
+              <span class="muted">Pens, markers, stickers, and washi layers.</span>
+            </span>
+          </a>
+          <a class="collection-tile" href="product.html">
+            <img src="https://images.unsplash.com/photo-1767216516661-deb40df6f489?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=1200" alt="Desk pouch and paper accessories">
+            <span class="collection-tile__content">
+              <strong>Desk and Gift Edits</strong>
+              <span class="muted">Accessories, carry items, and bundle ideas.</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="featured-products">
+      <div class="container">
+        <div class="section-heading--store">
+          <div>
+            <span class="eyebrow">Best Sellers</span>
+            <h2 class="section-title">Most loved right now</h2>
+          </div>
+          <p>Top-performing styles for students, journal lovers, and anyone building a cleaner desk setup.</p>
+          <a class="button button--secondary" href="collection.html">View collection</a>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card" data-purchase-root>
+            <button class="icon-button wishlist-btn" type="button" data-wishlist-button data-product-id="pastel-margin-notebook" aria-label="Add Pastel Margin Notebook to wishlist" aria-pressed="false">
+              <svg class="icon" aria-hidden="true"><use href="assets/images/icons.svg#icon-heart"></use></svg>
+            </button>
+            <a class="product-card__media" href="product.html"><img src="https://images.unsplash.com/photo-1743385779312-73ea241025d8?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=1200" alt="Pastel Margin Notebook"></a>
+            <div class="product-card__body">
+              <span class="sale-badge">Best seller</span>
+              <a class="product-card__name" href="product.html">Pastel Margin Notebook</a>
+              <p class="product-card__copy">Clean lined notebook with a soft cover palette, campus-friendly layout, and minimal finish.</p>
+              <div class="price-stack"><strong>PKR 1,850</strong><span class="compare-price">PKR 2,150</span></div>
+              <div class="product-note"><span>Notebook</span><span>Ready to dispatch</span></div>
+              <button class="button button--secondary button--full" type="button" data-add-to-cart>Add to cart</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-purchase-root>
+            <button class="icon-button wishlist-btn" type="button" data-wishlist-button data-product-id="bloom-cover-journal" aria-label="Add Bloom Cover Journal to wishlist" aria-pressed="false">
+              <svg class="icon" aria-hidden="true"><use href="assets/images/icons.svg#icon-heart"></use></svg>
+            </button>
+            <a class="product-card__media" href="product.html"><img src="https://images.unsplash.com/photo-1764818958908-d5efcec563d1?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=1200" alt="Bloom Cover Journal"></a>
+            <div class="product-card__body">
+              <span class="sale-badge">New in</span>
+              <a class="product-card__name" href="product.html">Bloom Cover Journal</a>
+              <p class="product-card__copy">A floral, feminine journal direction for gift buyers and girls who want a softer stationery mood.</p>
+              <div class="price-stack"><strong>PKR 2,790</strong><span class="compare-price">PKR 3,150</span></div>
+              <div class="product-note"><span>Journal</span><span>Gift option</span></div>
+              <button class="button button--secondary button--full" type="button" data-add-to-cart>Add to cart</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-purchase-root>
+            <button class="icon-button wishlist-btn" type="button" data-wishlist-button data-product-id="soft-mint-pen-set" aria-label="Add Soft Mint Pen Set to wishlist" aria-pressed="false">
+              <svg class="icon" aria-hidden="true"><use href="assets/images/icons.svg#icon-heart"></use></svg>
+            </button>
+            <a class="product-card__media" href="product.html#related"><img src="https://images.unsplash.com/photo-1764818958942-f104ba6f8358?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=1200" alt="Soft Mint Pen Set"></a>
+            <div class="product-card__body">
+              <span class="sale-badge">Editor pick</span>
+              <a class="product-card__name" href="product.html#related">Soft Mint Pen Set</a>
+              <p class="product-card__copy">Pastel gel pens and markers styled for clean notes, journaling spreads, and desk photos.</p>
+              <div class="price-stack"><strong>PKR 980</strong><span class="compare-price">PKR 1,180</span></div>
+              <div class="product-note"><span>Pens</span><span>Low stock</span></div>
+              <button class="button button--secondary button--full" type="button" data-add-to-cart>Add to cart</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-purchase-root>
+            <button class="icon-button wishlist-btn" type="button" data-wishlist-button data-product-id="semester-reset-planner" aria-label="Add Semester Reset Planner to wishlist" aria-pressed="false">
+              <svg class="icon" aria-hidden="true"><use href="assets/images/icons.svg#icon-heart"></use></svg>
+            </button>
+            <a class="product-card__media" href="collection.html"><img src="https://images.unsplash.com/photo-1767216516661-deb40df6f489?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=1200" alt="Semester Reset Planner"></a>
+            <div class="product-card__body">
+              <span class="sale-badge">Online exclusive</span>
+              <a class="product-card__name" href="collection.html">Semester Reset Planner</a>
+              <p class="product-card__copy">Weekly planning pages, assignment prompts, and enough structure for busy student schedules.</p>
+              <div class="price-stack"><strong>PKR 3,290</strong><span class="compare-price">PKR 3,650</span></div>
+              <div class="product-note"><span>Planner</span><span>Free shipping eligible</span></div>
+              <button class="button button--secondary button--full" type="button" data-add-to-cart>Add to cart</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="featured-supplies">
+      <div class="container">
+        <div class="section-heading--store">
+          <div>
+            <span class="eyebrow">Journaling Supplies</span>
+            <h2 class="section-title">The add-ons that make the desk feel complete</h2>
+          </div>
+          <p>Markers, tapes, labels, and compact accessories designed to pair naturally with your core paper-goods collection.</p>
+          <a class="button button--secondary" href="product.html#related">Shop add-ons</a>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card" data-purchase-root>
+            <button class="icon-button wishlist-btn" type="button" data-wishlist-button data-product-id="cloud-study-highlighters" aria-label="Add Cloud Study Highlighters to wishlist" aria-pressed="false">
+              <svg class="icon" aria-hidden="true"><use href="assets/images/icons.svg#icon-heart"></use></svg>
+            </button>
+            <a class="product-card__media" href="product.html#related"><img src="https://images.unsplash.com/photo-1765917921201-579794d9a55e?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=1200" alt="Cloud Study Highlighters"></a>
+            <div class="product-card__body">
+              <a class="product-card__name" href="product.html#related">Cloud Study Highlighters</a>
+              <p class="product-card__copy">Soft tones for color coding without the harsh neon look.</p>
+              <div class="price-stack"><strong>PKR 1,290</strong><span class="compare-price">PKR 1,490</span></div>
+              <button class="button button--secondary button--full" type="button" data-add-to-cart>Add to cart</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-purchase-root>
+            <button class="icon-button wishlist-btn" type="button" data-wishlist-button data-product-id="lettering-sticker-book" aria-label="Add Lettering Sticker Book to wishlist" aria-pressed="false">
+              <svg class="icon" aria-hidden="true"><use href="assets/images/icons.svg#icon-heart"></use></svg>
+            </button>
+            <a class="product-card__media" href="product.html#related"><img src="https://images.unsplash.com/photo-1764818958908-d5efcec563d1?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=1200" alt="Lettering Sticker Book"></a>
+            <div class="product-card__body">
+              <a class="product-card__name" href="product.html#related">Lettering Sticker Book</a>
+              <p class="product-card__copy">Decorative labels and mood pieces for journaling and gifting packs.</p>
+              <div class="price-stack"><strong>PKR 860</strong><span class="compare-price">PKR 1,050</span></div>
+              <button class="button button--secondary button--full" type="button" data-add-to-cart>Add to cart</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-purchase-root>
+            <button class="icon-button wishlist-btn" type="button" data-wishlist-button data-product-id="washi-tape-stack" aria-label="Add Washi Tape Stack to wishlist" aria-pressed="false">
+              <svg class="icon" aria-hidden="true"><use href="assets/images/icons.svg#icon-heart"></use></svg>
+            </button>
+            <a class="product-card__media" href="product.html#related"><img src="https://images.unsplash.com/photo-1743385779312-73ea241025d8?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=1200" alt="Washi Tape Stack"></a>
+            <div class="product-card__body">
+              <a class="product-card__name" href="product.html#related">Washi Tape Stack</a>
+              <p class="product-card__copy">Decorative paper tapes with a softer desk styling direction.</p>
+              <div class="price-stack"><strong>PKR 790</strong><span class="compare-price">PKR 920</span></div>
+              <button class="button button--secondary button--full" type="button" data-add-to-cart>Add to cart</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-purchase-root>
+            <button class="icon-button wishlist-btn" type="button" data-wishlist-button data-product-id="desk-carry-pouch" aria-label="Add Desk Carry Pouch to wishlist" aria-pressed="false">
+              <svg class="icon" aria-hidden="true"><use href="assets/images/icons.svg#icon-heart"></use></svg>
+            </button>
+            <a class="product-card__media" href="product.html#related"><img src="https://images.unsplash.com/photo-1767216516661-deb40df6f489?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=1200" alt="Desk Carry Pouch"></a>
+            <div class="product-card__body">
+              <a class="product-card__name" href="product.html#related">Desk Carry Pouch</a>
+              <p class="product-card__copy">A practical category placeholder for pouches and daily-carry accessories.</p>
+              <div class="price-stack"><strong>PKR 1,650</strong><span class="compare-price">PKR 1,850</span></div>
+              <button class="button button--secondary button--full" type="button" data-add-to-cart>Add to cart</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="story-grid">
+          <div class="shop-copy">
+            <span class="eyebrow">Why Noor Paperie</span>
+            <h2 class="section-title">A softer stationery brand with a sharper retail presentation</h2>
+            <p>Noor Paperie blends feminine pastel tones, cleaner typography, and practical product hierarchy so the storefront feels modern, elevated, and easy to shop across desktop and mobile.</p>
+          </div>
+          <div class="quote-strip">
+            <strong>Brand promise</strong>
+            <p>Thoughtful paper goods, giftable details, and a polished shopping experience built for modern stationery customers in Pakistan.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="section-heading--store">
+          <div>
+            <span class="eyebrow">Instagram Style</span>
+            <h2 class="section-title">A feed designed for desk inspiration</h2>
+          </div>
+          <p>Use this area for campaign imagery, launches, gifting edits, or study-desk moments that strengthen the brand mood.</p>
+        </div>
+        <div class="instagram-grid">
+          <a class="instagram-tile" href="product.html"><img src="https://images.unsplash.com/photo-1764818958942-f104ba6f8358?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=1200" alt="Pastel stationery setup"><span class="instagram-tile__label">@noorpaperie</span></a>
+          <a class="instagram-tile" href="collection.html"><img src="https://images.unsplash.com/photo-1743385779312-73ea241025d8?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=1200" alt="Open notebook and planner on desk"><span class="instagram-tile__label">Study desk</span></a>
+          <a class="instagram-tile" href="collection.html"><img src="https://images.unsplash.com/photo-1767216516661-deb40df6f489?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=1200" alt="Layered notebooks and stationery"><span class="instagram-tile__label">Paper stack</span></a>
+          <a class="instagram-tile" href="product.html"><img src="https://images.unsplash.com/photo-1765917921201-579794d9a55e?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=1200" alt="Desk pouch and journaling tools"><span class="instagram-tile__label">Desk carry</span></a>
+          <a class="instagram-tile" href="product.html"><img src="https://images.unsplash.com/photo-1706249433832-9705756d9916?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=1200" alt="Cute pastel drinkware setup"><span class="instagram-tile__label">Cute extras</span></a>
+          <a class="instagram-tile" href="checkout.html"><img src="https://images.unsplash.com/photo-1764818958908-d5efcec563d1?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=60&w=1200" alt="Giftable cup and pastel accessories"><span class="instagram-tile__label">Gift mood</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer footer-store footer-store--pastel">
+    <div class="container">
+      <div class="footer-surface">
+        <div class="footer-brand-panel">
+          <a class="logo" href="index.html">
+            <span class="logo__mark"><span class="logo__monogram">NP</span></span>
+            <span class="logo__text">
+              <span class="logo__name">Noor Paperie</span>
+              <span class="logo__tag">Paper goods studio</span>
+            </span>
+          </a>
+          <p>Pretty paper goods for students, gifting, and calm desk rituals with a softer premium storefront feel.</p>
+          <a class="button button--soft footer-cta" href="collection.html">Shop the collection</a>
+        </div>
+
+        <div class="footer-columns">
+          <div class="footer-column">
+            <h3>Quick links</h3>
+            <a href="collection.html">Shop notebooks</a>
+            <a href="product.html">Featured product</a>
+            <a href="checkout.html">Checkout</a>
+            <a href="filters.html">Filters page</a>
+          </div>
+
+          <div class="footer-column">
+            <h3>Customer care</h3>
+            <a href="checkout.html">Shipping details</a>
+            <a href="checkout.html">Exchange policy</a>
+            <a href="checkout.html">Payment methods</a>
+            <a href="checkout.html">Order support</a>
+          </div>
+
+          <div class="footer-column">
+            <h3>Contact studio</h3>
+            <p>Gulberg, Lahore, Pakistan</p>
+            <a href="mailto:hello@noorpaperie.pk">hello@noorpaperie.pk</a>
+            <a href="tel:+923001112233">+92 300 1112233</a>
+            <p>Mon - Sat, 11am to 7pm</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-social-row" aria-label="Brand channels">
+        <span class="footer-social">IG</span>
+        <span class="footer-social">TT</span>
+        <span class="footer-social">PIN</span>
+        <span class="footer-social">WA</span>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Copyright 2026 Noor Paperie.</span>
+        <span>Pastel paper goods for study, gifting, and journaling.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
+

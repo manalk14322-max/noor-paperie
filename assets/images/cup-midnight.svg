@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5f2eb"/>
+      <stop offset="100%" stop-color="#f8fbff"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#706961" flood-opacity=".24"/>
+    </filter>
+  </defs>
+  <rect width="800" height="900" rx="44" fill="url(#bg)"/>
+  <circle cx="170" cy="734" r="96" fill="#e9dccf"/>
+  <circle cx="650" cy="176" r="74" fill="#e4f0ec"/>
+  <g filter="url(#shadow)">
+    <rect x="180" y="170" width="172" height="450" rx="28" fill="#272729"/>
+    <rect x="200" y="192" width="132" height="404" rx="18" fill="#111315"/>
+    <path d="M228 362h78M228 404h78M228 446h78" stroke="#6d7377" stroke-width="10" stroke-linecap="round"/>
+    <path d="M448 180h96c40 0 72 32 72 72v266c0 64-52 116-116 116h-8c-64 0-116-52-116-116V252c0-40 32-72 72-72Z" fill="#24272b"/>
+    <path d="M474 210h44c48 0 86 38 86 86v208c0 52-42 94-94 94s-94-42-94-94V296c0-48 38-86 86-86Z" fill="#17191c"/>
+    <rect x="460" y="604" width="108" height="18" rx="9" fill="#485056"/>
+    <path d="M454 262c10-14 27-14 37 0M507 262c10-14 27-14 37 0" stroke="#566067" stroke-width="8" stroke-linecap="round"/>
+    <text x="486" y="690" fill="#5d656a" font-size="36" font-family="Georgia, 'Times New Roman', serif" letter-spacing="10">MUG</text>
+  </g>
+  <rect x="166" y="668" width="470" height="30" rx="15" fill="#ddd6ce" opacity=".7"/>
+</svg>
